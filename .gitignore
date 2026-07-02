@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+app/build/
+
+# Proprietary device variable lists and derived decode profiles — never commit
+*5270551*
+**/assets/*5270551*
